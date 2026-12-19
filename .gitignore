@@ -1,0 +1,11 @@
+.DS_Store
+.build/
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+spikes/capture-visibility/captest
+Tools/replay/.build/
+Tools/latency/.build/
+private/
+.impeccable/hook.cache.json
